@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Infertus.Math.Expressions/Infertus.Math.Expressions.csproj" />
+  <Project Path="Infertus.Math.Fractions.DemoConsoleApp/Infertus.Math.Fractions.DemoConsoleApp.csproj" />
+</Solution>
